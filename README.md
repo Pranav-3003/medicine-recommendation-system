@@ -11,6 +11,7 @@ Provide medicine recommendations
 Suggest precautions and preventive measures
 Recommend diet plans and workout routines
 Build an interactive and user-friendly web interface
+
 🧠 Technologies Used
 Programming Language: Python
 Libraries: Pandas, NumPy, Scikit-learn
@@ -25,7 +26,6 @@ Medicine-Recommendation-System/
 │   ├── precautions_df.csv
 │   ├── diets.csv
 │   └── workout_df.csv
-│
 │── model/
 │   └── model.pkl
 │
