@@ -1,0 +1,28 @@
+PROJECT REPORT
+
+1. Title of the selected problem statement
+Medicine Recommendation System – A system that recommends medicines, health precautions, diets, and workouts based on disease symptoms provided by the user.
+
+2. Objective of the work
+To design, implement, and deploy a full-stack automated machine learning solution that intelligently predicts a user's likely disease based on a combination of specific symptoms. The system aims to provide preliminary digital healthcare guidance by outputting descriptions, necessary lifestyle precautions, medications, and workouts tailored to the predicted diagnosis.
+
+3. Algorithm / model used
+Random Forest Classifier (Scikit-Learn). An ensemble machine learning algorithm that constructs multiple decision trees during training and outputs the mode of the classes as the prediction. It was selected because it is highly robust against overfitting and works exceptionally well with sparse binary matrices (like boolean symptom arrays).
+
+4. Dataset details
+The data was collected from the open-source Kaggle/GitHub "Disease-Prediction-and-Medical-Recommendation-System" repository. The datasets utilized include:
+- `Training.csv`: Connects an array of 132 different symptoms to specific diseases.
+- `medications.csv`: Maps diseases to standard recommended medical drugs.
+- `precautions_df.csv`: Lists up to 4 preventive measures for each disease.
+- `diets.csv` & `workout_df.csv`: Contains structured lifestyle data corresponding to the prognosis.
+
+5. Steps followed
+- Step 1: Dataset Collection & Selection - Implemented a Python script to dynamically fetch CSVs from the remote data repository.
+- Step 2: Data Preprocessing & Feature Engineering - Cleaned the CSV files, generated symptom-to-index dictionaries, and structured train/test subsets using `test_size=0.3`.
+- Step 3: Model Building & Evaluation - Trained the Random Forest model and analyzed accuracy via confusion matrices and classification reports in an automated Jupyter Notebook. 
+- Step 4: Result Analysis - Generated evaluation metrics establishing our model's competency.
+- Step 5: Deployment - Built a responsive, dynamic web-application interface using Streamlit, linking the trained `model.pkl` to the front-end user inputs. 
+
+6. Final result and conclusion
+The algorithm successfully learned to correctly map the variations of user symptoms to the corresponding target disease. Integrating the prediction model with the Streamlit dataframe engine enabled a rapid, smooth, and highly engaging UI. 
+Conclusion: Ensemble methods like Random Forest are highly effective at diagnosing categorical symptom relationships. The resulting deployed web application serves as a comprehensive, fully functional Medical Recommendation System fulfilling all assignment parameters.
